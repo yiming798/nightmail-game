@@ -1,0 +1,15 @@
+{
+  "name": "nightmail-game",
+  "version": "0.2.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check dist/src/game.js && node --check dist/src/scene.js && node --check dist/src/world-v2.js && node --check dist/src/engine-v2.js && node --check dist/src/models.js && node --check dist/src/materials.js",
+    "test:v2": "node --test tests/world-v2.test.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  }
+}

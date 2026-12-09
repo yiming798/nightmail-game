@@ -1,0 +1,29 @@
+; Open this project in Godot 4.5.1 or run its application bundle.
+config_version=5
+
+[application]
+config/name="凌晨三点的互联网 · 北汐邮路"
+config/version="0.3.0"
+run/main_scene="res://coast.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+config/icon="res://stamp.svg"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Nightmail North Tides"
+
+[display]
+window/size/viewport_width=1152
+window/size/viewport_height=648
+window/size/window_width_override=1152
+window/size/window_height_override=648
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.22, 0.39, 0.49, 1)
+2d/snap/snap_2d_transforms_to_pixel=false
+anti_aliasing/quality/msaa_2d=0
+
+[physics]
+common/physics_ticks_per_second=60
